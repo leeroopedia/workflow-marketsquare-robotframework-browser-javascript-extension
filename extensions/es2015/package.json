@@ -1,0 +1,13 @@
+{
+  "name": "browser-js-extension-es2015",
+  "version": "1.0.0",
+  "description": "ES2015+ JavaScript extension example for Robot Framework Browser library",
+  "scripts": {
+    "build": "babel src --out-dir lib"
+  },
+  "devDependencies": {
+    "@babel/cli": "^7.16.0",
+    "@babel/core": "^7.16.0",
+    "@babel/plugin-transform-modules-commonjs": "^7.16.0"
+  }
+}
